@@ -3,7 +3,7 @@ const express = require("express");
 const multer = require("multer");
 const empresaController = require("../controllers/empresaController");
 const authMiddleware = require("../middlewares/authMiddleware");
-const permisos = require("../Config/rolesConfig");
+const permisos = require("../config/rolesConfig");
 
 const router = express.Router();
 

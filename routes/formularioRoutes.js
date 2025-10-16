@@ -2,7 +2,7 @@
 const express = require("express");
 const formularioController = require("../controllers/formularioController");
 const authMiddleware = require("../middlewares/authMiddleware");
-const permisos = require("../Config/rolesConfig");
+const permisos = require("../config/rolesConfig");
 
 const router = express.Router();
 
